@@ -1,24 +1,26 @@
 # RTX Assault
 
-A tiny first-person sci-fi shooter built from scratch. **RTX Assault** can be
-played in a browser using Canvas or run as a Python desktop game using Tkinter.
+**Desert Ops** is an original third-person tactical shooter set at a remote
+desert outpost. The browser game uses a procedural 3D scene, a visible operator,
+hostile patrols, cover, and mouse-aimed firing. It is an original setting and
+does not use assets or maps from other games.
 
 ## Features
 
-- Ray-cast first-person rendering with neon sci-fi visuals
-- WASD movement, strafing, and keyboard turning
-- Mouse or Space shooting with muzzle-flash feedback
-- Line-of-sight checks and wall collision
-- Enemy health, player health, score, and target tracking
-- Arena-clear and game-over states with restart support
-- Custom HUD, crosshair, floor grid, weapon, and visual effects
+- Third-person 3D camera with a modeled operator and rifle
+- Procedurally shaded desert terrain, outpost buildings, guard tower, and cover
+- WASD movement, mouse look, and click-to-fire controls
+- Hostile patrols, line-of-sight attacks, health, and mission progress
+- Pause, victory, defeat, and redeploy states
 
 ## Play in a browser
 
 Open [firstgame-three.vercel.app](https://firstgame-three.vercel.app/). No
-installation is required.
+installation is required. The game is designed for desktop browsers with WebGL.
 
-## Run the desktop version
+## Run the Python desktop version
+
+The original Python/Tkinter prototype remains available.
 
 ### Requirements
 
@@ -34,24 +36,23 @@ python main.py
 | Input | Action |
 | --- | --- |
 | `W` / `S` | Move forward / backward |
-| `A` / `D` | Strafe left / right |
-| `Left` / `Right` | Turn |
-| Mouse click / `Space` | Fire |
-| `R` | Restart after victory or defeat |
+| `A` / `D` | Strafe |
+| Mouse | Look |
+| Left click | Fire |
+| `Esc` (browser) | Pause / resume |
+| `R` | Redeploy after mission end |
 | `Esc` (desktop) | Quit |
 
 ## How to Play
 
-Find and eliminate every target in the arena. Targets must be visible and in
-the crosshair to take damage. Stay alert: visible targets within range will
-also reduce your health. Clear all targets before your health reaches zero.
+Move through the compound, use cover, and eliminate the hostile patrol before
+your operator's health is depleted.
 
 ## Technology
 
-- Browser Canvas and JavaScript
-- Python and Tkinter Canvas (desktop version)
-- Standard-library math, random, and time modules
-- Custom ray-casting and depth-aware sprite rendering
+- Three.js and procedural geometry
+- Vite static build
+- Python and Tkinter Canvas (desktop prototype)
 
 ## License
 

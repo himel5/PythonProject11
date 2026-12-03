@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#141a1d">
+    <meta name="description" content="A third-person tactical shooter set at a remote desert outpost.">
+    <link rel="icon" href="data:,">
+    <title>Desert Ops | RTX Assault</title>
+  </head>
+  <body>
+    <main id="app">
+      <div id="viewport" aria-label="Desert Ops game world"></div>
+
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Desert Ops home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-name">FIELD <strong>OPS</strong></span>
+        </a>
+        <div class="mission-tag"><span class="signal"></span> OPERATION DUSTLINE <span class="tag-divider">/</span> SECTOR 04</div>
+        <div class="system-tag">TACTICAL SIMULATION <span>v2.0</span></div>
+      </header>
+
+      <section class="mission-panel" aria-label="Mission status">
+        <p class="panel-label">MISSION STATUS</p>
+        <h1 id="mission-status">Awaiting deployment</h1>
+        <p class="mission-copy" id="mission-copy">Secure the outpost. Eliminate hostile combatants.</p>
+        <div class="panel-divider"></div>
+        <div class="objective-row">
+          <span>HOSTILES</span>
+          <strong id="enemy-count">05 <small>REMAINING</small></strong>
+        </div>
+        <div class="objective-row">
+          <span>CONFIRMED</span>
+          <strong id="score">00</strong>
+        </div>
+      </section>
+
+      <section class="vitals-panel" aria-label="Player vitals">
+        <div class="vitals-heading"><span>OPERATOR VITALS</span><strong id="health-label">100%</strong></div>
+        <div class="health-track"><span id="health-fill"></span></div>
+        <p>ARMOR <span>STANDARD ISSUE</span></p>
+      </section>
+
+      <div id="crosshair" class="crosshair" aria-hidden="true"><span></span><i></i></div>
+      <div id="damage-flash" class="damage-flash" aria-hidden="true"></div>
+
+      <section id="overlay" class="overlay">
+        <div class="briefing">
+          <p class="panel-label" id="overlay-kicker">FIELD BRIEFING <span>// 04</span></p>
+          <h2 id="overlay-title">Dustline<br><em>Outpost.</em></h2>
+          <p id="overlay-copy">Move through the desert compound, use cover, and take down the hostile patrol. Keep your distance; return fire is incoming.</p>
+          <button id="deploy-button" type="button">Deploy operator <span aria-hidden="true">→</span></button>
+          <p class="briefing-note">ORIGINAL TACTICAL SIMULATION <span>·</span> NO DOWNLOAD REQUIRED</p>
+        </div>
+      </section>
+
+      <footer class="controls">
+        <div class="control"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVE</span></div>
+        <div class="control"><kbd>MOUSE</kbd><span>LOOK</span></div>
+        <div class="control"><kbd>LEFT CLICK</kbd><span>FIRE</span></div>
+        <div class="control"><kbd>ESC</kbd><span>PAUSE</span></div>
+        <p>Use the environment for cover <span>·</span> Press <kbd>R</kbd> to redeploy</p>
+      </footer>
+
+      <div id="webgl-warning" class="warning" hidden>
+        This game needs WebGL. Try a current browser with hardware acceleration enabled.
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
